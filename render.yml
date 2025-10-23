@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: telegram-crypto-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: 8426305372:AAEPqswiyHRIsnbHzoHPsSRAJ-HAwe__mgY
+        sync: false
+      - key: 7870040927
+        sync: false
+      - key: PORT
+        value: 8443
