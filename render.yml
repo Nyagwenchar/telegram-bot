@@ -6,9 +6,9 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: python bot.py
     envVars:
-      - key: 8426305372:AAEPqswiyHRIsnbHzoHPsSRAJ-HAwe__mgY
+      - key: BOT_TOKEN
         sync: false
-      - key: 7870040927
+      - key: ADMIN_IDS
         sync: false
       - key: PORT
         value: 8443
